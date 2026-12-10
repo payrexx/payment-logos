@@ -29,7 +29,6 @@ There are additional credit card logos in the repository.
 |-------------------------------------------------|-----------------------|
 | ![](assets/card-icons/card_twint.svg)           | TWINT                 |
 | ![](assets/card-icons/card_post-finance-pay.svg) | PostFinance Pay
-| ![](assets/card-icons/card_wirpay.svg)          | WIR                   |
 | ![](assets/card-icons/card_reka.svg)            | REKA                  |
 | ![](assets/card-icons/card_centi.svg)           | Centi                 |
 | ![](assets/card-icons/card_bank-transfer.svg)   | Kauf auf Rechnung     |
